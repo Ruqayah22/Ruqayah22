@@ -38,11 +38,17 @@ I am a Full Stack Developer
     src="https://media.giphy.com/media/LMt9638dO8dftAjtco/giphy.gif" width="100"><img src="https://media3.giphy.com/media/kdFc8fubgS31b8DsVu/giphy.webp" width="100"><img 
     src="https://i.giphy.com/media/KzJkzjggfGN5Py6nkT/200.webp" width="100"><img src="https://i.giphy.com/media/IdyAQJVN2kVPNUrojM/200.webp" width="100"><img 
     src="https://media.giphy.com/media/XAxylRMCdpbEWUAvr8/giphy.gif" width="100"><img src="https://media.giphy.com/media/fsEaZldNC8A1PJ3mwp/giphy.gif" width="100"><img 
-    src="https://media.giphy.com/media/tAjb5pyCEBhEb8jWxC/giphy.gif" width="100"><img src="https://media.giphy.com/media/ZIEqJCPv4D93FmUVTG/giphy.gif" width="100"><img         
+    src="https://media.giphy.com/media/tAjb5pyCEBhEb8jWxC/giphy.gif" width="100"><!-- TypeScript -->
+<img src="https://raw.githubusercontent.com/remojansen/logo.ts/master/ts.png" width="100" />
+
+<!-- RxJS -->
+<img src="https://rxjs.dev/generated/images/marketing/home/Rx_Logo-512-512.png" width="100" /><img src="https://media.giphy.com/media/ZIEqJCPv4D93FmUVTG/giphy.gif" width="100"><img         
     src="https://media.giphy.com/media/ZAxMz67MMR0NiNneq1/giphy.gif" width="100"><img src="https://media.giphy.com/media/upzyp6XVJzmMWat2fW/giphy.gif" width="100"><img 
     src="https://media.giphy.com/media/EK2mrZl48ZwYFMgv04/giphy.gif" width="100">
+
+     
   </p>
-</div>
+  </div>
 
 ---
 ### :fire: My DailyDiv :
