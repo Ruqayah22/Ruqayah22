@@ -56,6 +56,6 @@ I am a Full Stack Developer
 <a href="https://app.daily.dev/ruqayah"><img src="https://api.daily.dev/devcards/v2/xPnOslj8JgdAWmjk7JRU0.png?r=ofq" width="356" alt="Ruqayah N.K's Dev Card"/></a>
 ---
 ### :fire: My Stats :
-![Ruqayah's GitHub stats](https://vercel.com/ruqayah22s-projects/github-readme-stats/5HPAHn8gFd8vpHH5k57eMx1gTwWd/api?username=Ruqayah22&show_icons=true&theme=dracula)
+![Ruqayah's GitHub stats](https://github-readme-stats-five-khaki-64.vercel.app/api?username=Ruqayah22&show_icons=true&theme=dracula&count_private=true)
 
-![Ruqayah](https://github-readme-stats.vercel.app/api/top-langs/?username=Ruqayah22&layout=compact&theme=dracula)
+![Ruqayah](https://github-readme-stats-five-khaki-64.vercel.app/api/top-langs/?username=Ruqayah22&layout=compact&theme=dracula)
